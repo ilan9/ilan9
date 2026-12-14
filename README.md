@@ -1,6 +1,6 @@
 ### Salut 👋, moi c'est Ilan
 
-Étudiant en informatique à l'**USMB** (en **L2 Cursus Master Ingénierie (CMI) Informatique**). Je m'intéresse au développement logiciel, aux jeux vidéo et bien sûr à l'IA.
+Étudiant en informatique à l'**USMB** (en **L2 Cursus Master Ingénierie (CMI) Informatique**). Je m'intéresse au développement (logiciel et jeux vidéo) ainsi qu'à l'IA.
 
 - 🎯 Objectif : **Trouver un stage de développement de jeux vidéo de 3 semaines en juin**
 - 📫 Me contacter : **ilan.pioche@gmail.com**
